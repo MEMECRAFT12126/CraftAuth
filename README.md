@@ -117,6 +117,7 @@ Craftout/
 
 ## Documentación y panel
 
+- Web de Craftout: https://craftcode-website.pages.dev/craftout
 - Panel de CraftAuth: https://craftcode-website.pages.dev/craftauth
 - Guía paso a paso: [`GUIA.md`](GUIA.md) · https://craftcode-website.pages.dev/sdk/craftauth/README.md
 - Web de CraftCode: https://craftcode-website.pages.dev
