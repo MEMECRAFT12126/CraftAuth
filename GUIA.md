@@ -13,7 +13,7 @@ Esta guía explica, paso a paso, cómo conectar tu app a CraftAuth.
 
 ## Archivos del SDK
 
-Los archivos también están publicados en GitHub: [`MEMECRAFT12126/Craftout`](https://github.com/MEMECRAFT12126/Craftout).
+Los archivos también están publicados en GitHub: [`MEMECRAFT12126/CraftAuth`](https://github.com/MEMECRAFT12126/CraftAuth).
 
 | Lenguaje | Archivo principal | Ejemplo | Requisitos |
 | --- | --- | --- | --- |
