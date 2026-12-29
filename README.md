@@ -1,6 +1,6 @@
-# Craftout · SDKs oficiales de CraftAuth
+# CraftAuth · SDKs oficiales
 
-Craftout reúne los **SDK oficiales de CraftAuth**, el servicio de autenticación con claves, licencias y usuarios de **Craft Company** (la empresa detrás de CraftCode). Con CraftAuth puedes añadir a tu proyecto:
+Este repositorio reúne los **SDK oficiales de CraftAuth**, el servicio de autenticación con claves, licencias y usuarios de **Craft Company** (la empresa detrás de CraftCode). Con CraftAuth puedes añadir a tu proyecto:
 
 - Credenciales por proyecto: clave pública `pk_live_…` para la app y clave secreta `sk_live_…` para tu servidor.
 - Licencias `CA-XXXX-XXXX-XXXX-XXXX` con plan, caducidad, límite de dispositivos y revocación.
@@ -27,7 +27,7 @@ Craftout reúne los **SDK oficiales de CraftAuth**, el servicio de autenticació
 4. **Prueba la conexión** con `ping` y empieza a validar licencias o a iniciar sesión.
 
 ```bash
-git clone https://github.com/MEMECRAFT12126/Craftout.git
+git clone https://github.com/MEMECRAFT12126/CraftAuth.git
 ```
 
 ### JavaScript
@@ -106,7 +106,7 @@ Prueba completa: edita [`python/example.py`](python/example.py) con tus claves y
 ## Estructura del repositorio
 
 ```text
-Craftout/
+CraftAuth/
   javascript/   craftauth.mjs, example.mjs
   csharp/       CraftAuth.cs, Example.cs
   cpp/          craftauth.hpp, example.cpp
@@ -117,11 +117,11 @@ Craftout/
 
 ## Documentación y panel
 
-- Web de Craftout: https://craftcode-website.pages.dev/craftout
+- Web de CraftAuth SDKs: https://craftcode-website.pages.dev/craftauth-sdk
 - Panel de CraftAuth: https://craftcode-website.pages.dev/craftauth
 - Guía paso a paso: [`GUIA.md`](GUIA.md) · https://craftcode-website.pages.dev/sdk/craftauth/README.md
 - Web de CraftCode: https://craftcode-website.pages.dev
-- Repositorio: https://github.com/MEMECRAFT12126/Craftout
+- Repositorio: https://github.com/MEMECRAFT12126/CraftAuth
 
 ## Métodos disponibles en los SDK
 
